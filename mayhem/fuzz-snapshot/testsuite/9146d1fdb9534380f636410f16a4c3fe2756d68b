@@ -1,0 +1,17 @@
+<SWSSNAPSHOT "Verse mix" 1 255 1700000000 "notes here"
+TRACK {0A1B2C3D-1111-2222-3ËÊÊÊ56666} 0.5 -0.25 0 0 1 3 1 6 1 0 0 -1 0 ! 0
+NAME "drums" 1
+AUXSEND {0A1B2C3D-1111-2222-33ë3-444455ËÊÉÉÉÈ‚Ø0 0.7 0 0 0 0 0 0 -1:U 0 -1 0
+<AUXVOVNECLA
+T ;
+PT SHOT "Verse mix" 1 255 1700<SWSSNAPSHOT "Verse mix" 1 255 170000000 "notes eŸhre"
+DgPwAAAAAAAAAA
+>
+FX "JS: gain" 0.5 0.25
+<FXCHAIN
+SHOW 0
+<JS loser/3BandEQ ""
+0 0
+>
+>
+>

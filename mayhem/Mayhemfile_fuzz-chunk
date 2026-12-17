@@ -1,0 +1,9 @@
+project: savantenvs/sws
+target: fuzz-chunk
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-chunk/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_chunk
+    libfuzzer: true
+    timeout: 5
